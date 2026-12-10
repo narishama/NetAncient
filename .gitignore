@@ -1,0 +1,27 @@
+# dependencias
+node_modules/
+
+# variables de entorno
+.env
+.env.*
+!.env.example
+
+# compilacion
+dist/
+build/
+
+# registros
+*.log
+
+# editores
+.vscode/
+.idea/
+
+# sistema operativo
+.DS_Store
+Thumbs.db
+
+# python
+__pycache__/
+.venv/
+*.pyc

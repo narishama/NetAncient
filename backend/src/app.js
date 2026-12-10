@@ -1,0 +1,11 @@
+import express from 'express';
+import cors from 'cors';
+import authRoutes from './routes/authRoutes.js';
+import manejarError from './middlewares/errorMiddleware.js';
+const app = express();
+app.use(cors({ origin: process.env.FRONTEND_URL || 'http://localhost:5173' }));
+app.use(express.json({ limit: '16kb' }));
+app.get('/api', (req, res) => res.json({ mensaje: 'NetAncient API' }));
+app.use('/api/auth', authRoutes);
+app.use(manejarError);
+export default app;
